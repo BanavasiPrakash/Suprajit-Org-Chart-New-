@@ -134,13 +134,13 @@ function drawChart(data) {
  OrgChart.templates.olivia.plus =
   '<g style="cursor:pointer;">' +
   '<circle cx="15" cy="15" r="14" fill="#fff" stroke="#000" stroke-width="5"></circle>' +
-  '<line x1="8" y1="15" x2="22" y2="15" stroke="#000" stroke-width="5" />' +
+  '<line x1="8" y1="15" x2="22" y2="15" stroke="#fb0505ff" stroke-width="8" />' +
   '<line x1="15" y1="8" x2="15" y2="22" stroke="#000" stroke-width="5" />' +
   '</g>';
 
 OrgChart.templates.olivia.minus =
   '<g style="cursor:pointer;">' +
-  '<circle cx="15" cy="15" r="14" fill="#fff" stroke="#000" stroke-width="4"></circle>' +
+  '<circle cx="15" cy="15" r="14" fill="#fff" stroke="#f90303ff" stroke-width="8"></circle>' +
   '<line x1="8" y1="15" x2="22" y2="15" stroke="#000" stroke-width="5" />' +
   '</g>';
 
